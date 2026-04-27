@@ -1,0 +1,12 @@
+com\example\csc\service\ProductService.class
+com\example\csc\ClientSideCacheBcastDemo.class
+com\example\csc\controller\CacheController.class
+com\example\csc\controller\DemoController.class
+com\example\csc\model\Product.class
+com\example\csc\config\RedisConfig.class
+com\example\csc\model\CacheStatsResponse.class
+com\example\csc\model\BenchmarkResult.class
+com\example\csc\ClientSideCacheBcastDemo$ConnectionSettings.class
+com\example\csc\CscDemoApplication.class
+com\example\csc\controller\ProductController.class
+com\example\csc\ClientSideCacheBcastDemo$BooleanSupplier.class
