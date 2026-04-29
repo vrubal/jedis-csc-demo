@@ -70,13 +70,13 @@ mvn -q exec:java -Dredis.host=10.0.0.5 -Dredis.port=6380
 
 # Redis Cloud with ACL credentials over plaintext
 mvn -q exec:java \
-  -Dredis.host=redis-14439.c275.us-east-1-4.ec2.cloud.redislabs.com \
+  -Dredis.host=localhost \
   -Dredis.port=14439 \
   -Dredis.user=default \
   -Dredis.password=YOUR_PASSWORD
 
 # Same thing as one URL
-mvn -q exec:java -Dredis.url=redis://default:YOUR_PASSWORD@redis-14439.c275.us-east-1-4.ec2.cloud.redislabs.com:14439
+mvn -q exec:java -Dredis.url=redis://default:YOUR_PASSWORD@localhost:14439
 
 # TLS-enabled Redis (rediss:// or -Dredis.tls=true)
 mvn -q exec:java -Dredis.url=rediss://default:YOUR_PASSWORD@your-host:6380
